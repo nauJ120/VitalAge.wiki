@@ -8,7 +8,6 @@
 4. [Arquitectura del Sistema](#arquitectura-del-sistema)
 5. [Contribuciones](#contribuciones)
 6. [FAQ (Preguntas Frecuentes)](#faq-preguntas-frecuentes)
-7. [Contacto](#contacto)
 
 ---
 
@@ -150,8 +149,4 @@ Por favor, abre un ticket en la sección de "Issues" del repositorio y proporcio
 - Pasos para reproducirlo.
 - Capturas de pantalla si es posible.
 
----
 
-## **Contacto**
-
-Si tienes dudas o sugerencias, puedes contactarnos a través de [correo electrónico](mailto:contacto@vitalage.com).
